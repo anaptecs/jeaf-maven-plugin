@@ -1,0 +1,4 @@
+com.anaptecs.jeaf.maven.test.workload.DefaultPipeline
+com.anaptecs.jeaf.maven.test.workload.ElasticPipeline
+com.anaptecs.jeaf.maven.test.workload.MinimalPipeline
+com.anaptecs.jeaf.maven.test.workload.StaticPipeline

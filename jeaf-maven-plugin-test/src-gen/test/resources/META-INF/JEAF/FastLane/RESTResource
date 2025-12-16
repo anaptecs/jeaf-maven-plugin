@@ -1,0 +1,2 @@
+com.anaptecs.jeaf.maven.test.rest.ClassWithRESTAnnotation
+com.anaptecs.jeaf.maven.test.rest.MethodWithRESTAnnotation
