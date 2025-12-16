@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration>
+	<Appenders>
+		<Console name="STDOUT" target="SYSTEM_OUT">
+			<PatternLayout pattern="[%p] %m\n"/>
+		</Console>
+	</Appenders>
+	<Loggers>
+		<Root level="INFO">
+			<AppenderRef ref="STDOUT"/>
+		</Root>
+		<Logger name="JEAF_DEFAULT_LOGGER" level="ERROR" />
+	</Loggers>
+</Configuration>

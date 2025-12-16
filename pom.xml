@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+	<modelVersion>4.0.0</modelVersion>
+
+	<!-- Parent POM contains all general settings for building and releasing of all JEAF projects. -->
+	<parent>
+		<groupId>com.anaptecs.jeaf</groupId>
+		<artifactId>jeaf-plugin-project-parent</artifactId>
+		<version>1.16.0</version>
+	</parent>
+
+	<groupId>com.anaptecs.jeaf.maven</groupId>
+	<artifactId>jeaf-maven-plugin-project</artifactId>
+	<version>1.8.1-SNAPSHOT</version>
+	<packaging>pom</packaging>
+	<name>JEAF Maven Plugin Project</name>
+	<description>JEAF Maven Plugin can be used to simplify development when using JEAF.</description>
+	<url>https://www.anaptecs.de/jeaf</url>
+
+	<scm>
+		<connection>scm:git:https://bitbucket.org/anaptecs/jeaf-maven-plugin.git</connection>
+		<developerConnection>scm:git:https://bitbucket.org/anaptecs/jeaf-maven-plugin.git</developerConnection>
+		<url>https://bitbucket.org/anaptecs/jeaf-maven-plugin</url>
+		<tag>HEAD</tag>
+	</scm>
+	
+	<distributionManagement>
+		<snapshotRepository>
+			<id>github</id>
+			<url>https://maven.pkg.github.com/anaptecs/jeaf-maven-plugin</url>
+		</snapshotRepository>
+	</distributionManagement>
+
+	<properties>
+		<jeaf.x-fun.impl.version>1.8.1-SNAPSHOT</jeaf.x-fun.impl.version>
+		<jeaf.tools.api.version>1.8.1-SNAPSHOT</jeaf.tools.api.version>
+		<jeaf.core.api.version>1.8.1-SNAPSHOT</jeaf.core.api.version>
+		<jeaf.core.impl.version>1.8.1-SNAPSHOT</jeaf.core.impl.version>
+		<jeaf.json.api.version>1.8.1-SNAPSHOT</jeaf.json.api.version>
+		<jeaf.persistence.api.version>1.8.1-SNAPSHOT</jeaf.persistence.api.version>
+		<jeaf.workload.api.version>1.8.1-SNAPSHOT</jeaf.workload.api.version>
+		<jeaf.fastlane.api.version>1.8.1-SNAPSHOT</jeaf.fastlane.api.version>
+		
+		<!-- As tests are still based on JUnit 3, we have to overwrite defaults from parent pom.
+		<maven.surefire.version>2.12.4</maven.surefire.version>
+		 -->
+	</properties>
+
+	<modules>
+		<module>jeaf-maven-plugin</module>
+		<module>jeaf-maven-plugin-dependent-lib</module>
+		<module>jeaf-maven-plugin-test</module>
+	</modules>
+</project>
