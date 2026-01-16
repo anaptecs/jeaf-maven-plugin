@@ -36,7 +36,7 @@
 		<jeaf.tools.api.version>1.8.1-SNAPSHOT</jeaf.tools.api.version>
 		<jeaf.core.api.version>1.8.1-SNAPSHOT</jeaf.core.api.version>
 		<jeaf.core.impl.version>1.8.1-SNAPSHOT</jeaf.core.impl.version>
-		<jeaf.json.api.version>1.8.1-SNAPSHOT</jeaf.json.api.version>
+		<jeaf.json.api.version>2.0.0</jeaf.json.api.version>
 		<jeaf.persistence.api.version>1.8.1-SNAPSHOT</jeaf.persistence.api.version>
 		<jeaf.workload.api.version>1.8.1-SNAPSHOT</jeaf.workload.api.version>
 		<jeaf.fastlane.api.version>1.8.1-SNAPSHOT</jeaf.fastlane.api.version>
